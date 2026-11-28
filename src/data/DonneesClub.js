@@ -161,8 +161,8 @@ export const passationPoste = {
     "Avant de quitter ton poste ou de passer le relais à l'équipe suivante, vérifie ces points essentiels :",
   etapes: [
     "Faire le point sur le stock buvette (boissons fraîches, monnaie, consommables) et la propreté.",
-    "Signaler tout incident, matériel abîmé ou objet trouvé au responsable de salle ou a un salarié présent sur place.",
-    "N'hésites pas à communiquer avec les repreneurs sur ton ressenti ou sur l'existance de cette application.",
+    "Signaler tout incident, matériel abîmé ou objet trouvé au responsable de salle, à un salarié présent sur place et passer l'information au bénévole suivant. ",
+    "N'hésites pas à communiquer avec les autres bénévoles/joueurs/joueuses, sur l'existance de cette application ou à faire un retour via le google forms.",
   ],
 };
 
@@ -280,20 +280,20 @@ export const trombinoscope = [
   },
    {
     id: "trombi-4",
-    prenomNom: "Julien Rousseau",
-    role: "Table de marque / arbitrage",
+    prenomNom: "Léo CAGET",
+    role: "Bénévole et joueur SM",
     photo: "",
   },
    {
     id: "trombi-5",
-    prenomNom: "Julien Rousseau",
-    role: "Table de marque / arbitrage",
+    prenomNom: "Alex LETORT",
+    role: "Bénévole et joueur SM",
     photo: "",
   },
      {
     id: "trombi-5",
-    prenomNom: "Julien Rousseau",
-    role: "Table de marque / arbitrage",
+    prenomNom: "Dimitri LASFAR",
+    role: "Bénévole et joueur SM",
     photo: "",
   },
 ];
